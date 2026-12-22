@@ -22,6 +22,9 @@
   <a href="https://github.com/DonTranQuiL/virtual-battery-controller/actions">
     <img src="https://img.shields.io/github/actions/workflow/status/DonTranQuiL/virtual-battery-controller/hacs.yaml?style=for-the-badge&label=HACS%20VALIDATION&color=5dbb0f" alt="HACS Validation">
   </a>
+  <a href="https://github.com/DonTranQuiL/virtual-battery-controller/actions/workflows/codeql.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/DonTranQuiL/virtual-battery-controller/codeql.yml?style=for-the-badge&label=CodeQL" alt="CodeQL">
+  </a>
 
   <!-- Code Quality -->
   <a href="https://github.com/pre-commit/pre-commit">
@@ -149,6 +152,12 @@ The integration logs estimated savings to your Home Assistant logs in real-time,
 | :--- | :--- |
 | `binary_sensor.virtual_battery_arbitrage_charging` | High if energy is cheap or solar is available. |
 | `sensor.virtual_battery_state_of_charge` | 0–100% SoC based on thermal storage. |
+
+## 🔒 Security & Privacy
+
+- **Automated security scanning:** Continuously scanned on every commit, pull request, and weekly schedule with [GitHub CodeQL](https://github.com/DonTranQuiL/virtual-battery-controller/actions/workflows/codeql.yml) and **Dependabot** vulnerability alerts.
+- **No telemetry or tracking:** This integration does not collect analytics or phone home — it only communicates with its configured data source and your local Home Assistant instance.
+- **Responsible disclosure:** Private vulnerability reporting is enabled. See [SECURITY.md](https://github.com/DonTranQuiL/virtual-battery-controller/security/policy) to report a security issue privately.
 
 ---
 
